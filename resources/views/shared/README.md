@@ -1,0 +1,1 @@
+this folder will have all the shared Ui between the user types
